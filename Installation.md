@@ -13,4 +13,8 @@ To install a local instance of Co.Koa, you will need to install the co-koa-cli f
 
 5. Now type `npm i` to install Co.Koa's dependencies.
 
-6. Your project is installed! You'll need to wire it up with a mongoose database to finish things off!
+6. Your project is installed! You'll need to wire it up with a mongoose database to finish things off.  Visit https://www.mongodb.com/ for instructions.
+
+7. in you project, navigate to `\config\config.json` and set the MongoDB_URI accordingly (most likely, the default config URI will work while testing things out on a local machine).
+
+8. You're ready to go!
