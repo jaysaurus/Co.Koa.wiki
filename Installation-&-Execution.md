@@ -19,7 +19,13 @@ To install a local instance of Co.Koa, you will need to install the co-koa-cli f
 
 8. Co.Koa is installed!
 
+---
+
 ### Execution
 1. Ensure you have a MongoDB instance running in the background and that it's setup to start with your development environment.
 
-2. type `node app.js` in the root directory of your Co.Koa project. Optionally, should you wish to run an environment other than development, simply type: `node app.js -e <EnvironmentName>` replacing `<EnvironmentName>` with the name of the desired environment.
+2. type `node app.js` in the root directory of your Co.Koa project. Optionally, should you wish to run an environment other than development, simply type: 
+
+   `node app.js -e <EnvironmentName>` 
+
+   replacing `<EnvironmentName>` with the name of the desired environment.
