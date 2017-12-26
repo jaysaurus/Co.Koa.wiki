@@ -1,4 +1,3 @@
-(This document is pending NPM release, probably late December 2017/early January 2018.  These instructions will not work at this juncture)
 **Note** Co.Koa has only been tested with Linux environments.  Support for other OS environments is purely speculative.
 
 To install a local instance of Co.Koa, you will need to install the co-koa-cli from the NPM repository.  If you do not as yet have NPM and/or NodeJS installed, please visit: https://www.npmjs.com/ and follow the relevant instructions.
