@@ -22,6 +22,8 @@ To install a local instance of Co.Koa, you will need to install the co-koa-cli f
 
 8. Co.Koa is installed!
 
+---
+
 ### Installation via Global CLI
 
 1. To install co-koa-cli, enter `npm i co-koa-cli -g` into your terminal
