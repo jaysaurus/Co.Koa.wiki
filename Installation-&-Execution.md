@@ -23,6 +23,7 @@ To install a local instance of Co.Koa, you will need to install the co-koa-cli f
 8. Co.Koa is installed!
 
 (**Note** it is possible to install Co.Koa via an npx call within a directory, however, your local package.json will be overwritten by the CLI in the process)
+
 ---
 
 ### Execution
